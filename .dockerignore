@@ -1,0 +1,11 @@
+node_modules
+.next
+.env
+.env.*
+.git
+.vscode
+dist
+build
+npm-debug.log
+yarn.lock
+pnpm-lock.yaml
